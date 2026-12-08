@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Moedas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,
+    14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&family=Roboto:ital,
+    wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <img src="./img/logo.gif" rel="logo-converter-moeda" class="logo-moeda">
+
+    <main class="conteiner">
+
+        <section class="conversor">
+
+            <div>
+                <label id="valor">Converter de:</label>
+                <input type="text" id="real" placeholder="Rs Moeda Real">
+            </div>
+
+            <div>
+                <label id="valor-select">Converter para:</label>
+                <select>
+                    <option value="Dolar">US$ Dolar americano</option>
+                    <option value="Euro">€ Euro</option>
+                </select>
+            </div>
+
+            <div>
+                <label id="valor-conv">Valor:</label>
+                <input type="text" id="real" placeholder="Rs Valor conversão">
+            </div>
+
+            <button id="btn">Converter</button>
+
+        </section>
+
+        <section class="resultado">
+
+            <div class="conversão">
+
+                <div class="resultado-moeda">
+                    <img src="./img/brasil 2.png" alt="logo-moeda-convertida">
+                    <p>Real</p>
+                    <p>R$ 0.00</p>
+                </div>
+
+                <img src="./img/Vector-seta.png" rel="vetor-seta">
+
+                <div class="resultado-convertido">
+                    <img src="./img/estados-unidos (1) 1.png" alt="logo-moeda-convertida">
+                    <p>Dólar Americano</p>
+                    <p>US$ 0.00</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Desenvolvido por: Sérgio Eugênio 2026</p>
+        </footer>
+
+    </main>
+
+
+
+</body>
+
+</html>
