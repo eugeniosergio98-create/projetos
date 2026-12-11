@@ -82,7 +82,7 @@
 
     if (currencyselect.value == "China") {
         currencyName.innerHTML = "Yuan Chinês"
-        currencyimage.src = "./assets/yuan.webp"
+        currencyimage.src = "./assets/yuan1.webp"
         currencyimage.style.width = "52px"}
 
         convertvalue()
